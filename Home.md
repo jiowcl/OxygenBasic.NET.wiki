@@ -2,7 +2,7 @@ Welcome to the OxygenBasic.NET wiki!
 
 Load a OxygenBasic script from file.
 
-`test_fib.txt`
+`test_fib.txt` file content.
 
 ```vb
 function Fibonacci (int n) as int
@@ -20,7 +20,7 @@ end function
 print Fibonacci(10)
 ```
 
-`Program.cs`
+`Program.cs` file content.
 
 ```csharp
 string scriptPath = @"Sample\test_fib.txt";
