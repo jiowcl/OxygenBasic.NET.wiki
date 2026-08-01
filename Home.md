@@ -26,6 +26,7 @@ print Fibonacci(10)
 string scriptPath = @"Sample\test_fib.txt";
 string scriptBuffer = File.ReadAllText(scriptPath, Encoding.UTF8);
 
+Oxygenbasic.InitHost();
 Oxygenbasic.O2Basic(scriptBuffer);
 Oxygenbasic.Exec();
 
